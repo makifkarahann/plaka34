@@ -1,1 +1,8 @@
-# plaka34
+# Plaka 34 güncelleme dosyaları
+
+Oyun açılırken `surum.json` dosyasına bakar ve yalnızca değişen parçaları `p/` klasöründen indirir.
+Bu depodaki dosyaları elle değiştirme, oyun güncelleme bulamaz.
+
+Harita © OpenStreetMap, Overture Maps, Microsoft, ESA WorldCover · Doku, ağaç ve gökyüzü: Poly Haven · Yükseklik: Terrain Tiles
+İnsan modeli: MakeHuman · Yürüyüş: CMU mocap.cs.cmu.edu (NSF EIA-0196217) · Sesler: freesound.org (CC0) · Müzik: OpenGameArt (CC0) · Yazı tipi: Barlow (OFL)
+Araba ve motorlar: "Realistic Cars", "Premium Motorcycles", "Passenger Jets", "Premium Aircraft", vinish.dev, CC BY 4.0, sadeleştirildi
