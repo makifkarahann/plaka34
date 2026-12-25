@@ -6,3 +6,6 @@ Bu depodaki dosyaları elle değiştirme, oyun güncelleme bulamaz.
 Harita © OpenStreetMap, Overture Maps, Microsoft, ESA WorldCover · Doku, ağaç ve gökyüzü: Poly Haven · Yükseklik: Terrain Tiles
 İnsan modeli: MakeHuman · Yürüyüş: CMU mocap.cs.cmu.edu (NSF EIA-0196217) · Sesler: freesound.org (CC0) · Müzik: OpenGameArt (CC0) · Yazı tipi: Barlow (OFL)
 Araba ve motorlar: "Realistic Cars", "Premium Motorcycles", "Passenger Jets", "Premium Aircraft", vinish.dev, CC BY 4.0, sadeleştirildi
+
+## Araba içi modeli
+"Volvo S90 Recharge (Free)", lazercar, sketchfab.com/3d-models/9462b07c10244fd4a28d86846dc9e3a9, CC BY 4.0 (logolar çıkarıldı, sadeleştirildi, renkleri değiştirildi)
