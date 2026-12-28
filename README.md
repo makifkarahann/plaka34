@@ -10,6 +10,10 @@ Araba ve motorlar: "Realistic Cars", "Premium Motorcycles", "Passenger Jets", "P
 ## Araba içi modeli
 "Volvo S90 Recharge (Free)", lazercar, sketchfab.com/3d-models/9462b07c10244fd4a28d86846dc9e3a9, CC BY 4.0 (logolar çıkarıldı, sadeleştirildi, renkleri değiştirildi)
 "Eachine E58 Pocket Drone - Game Ready Asset", the_Thorminator, sketchfab.com/3d-models/95c15555467b455ea9e2e923904e9b60, CC BY 4.0 (yazılar çıkarıldı, renkleri açıldı)
+"Cat Sitting", chaitanyak, sketchfab.com/3d-models/f668e55f12d8460f898545855b0f244d, CC BY 4.0 (sadeleştirildi)
+
+"Dog", mikamer, sketchfab.com/3d-models/2d69b8134a2e43888ee4fbef224763b4, CC BY 4.0 (yeniden renklendirildi)
+
 "Piper Pa 18", helijah, sketchfab.com/3d-models/413e3f81b0db4e0ebba0f27490732770, CC BY 4.0 (kayıt yazıları çıkarıldı)
 "Isuzu Erga Mio bus", own.guest, sketchfab.com/3d-models/050e8acd0bbc4da0902a8a874ef10fca, CC BY 4.0 (yazıları ve renkleri değiştirildi, aynalandı, körüklü sürümü türetildi)
 "Rettungswagen / Krankenwagen / Ambulance", GRIP420, sketchfab.com/3d-models/e6c4858d34f0440394c2aa772ebaca38, CC BY 4.0 (yazılar ve amblemler değiştirildi, sadeleştirildi)
