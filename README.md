@@ -15,6 +15,8 @@ Araba ve motorlar: "Realistic Cars", "Premium Motorcycles", "Passenger Jets", "P
 "Dog", mikamer, sketchfab.com/3d-models/2d69b8134a2e43888ee4fbef224763b4, CC BY 4.0 (yeniden renklendirildi)
 
 "Piper Pa 18", helijah, sketchfab.com/3d-models/413e3f81b0db4e0ebba0f27490732770, CC BY 4.0 (kayıt yazıları çıkarıldı)
+"Airbus Cockpit Interior", davidolaleye1, sketchfab.com/3d-models/06ca045e131b4cfdac76ddbd55ed3b4a, CC BY 4.0 (yazılar çıkarıldı, ekranlar yeniden çizildi, sadeleştirildi)
+"Economy Seat", marksmith93, sketchfab.com/3d-models/2b3d0e85ea2f4f1fbb245f30e41f0300, CC BY 4.0 (sadeleştirildi)
 "Isuzu Erga Mio bus", own.guest, sketchfab.com/3d-models/050e8acd0bbc4da0902a8a874ef10fca, CC BY 4.0 (yazıları ve renkleri değiştirildi, aynalandı, körüklü sürümü türetildi)
 "Rettungswagen / Krankenwagen / Ambulance", GRIP420, sketchfab.com/3d-models/e6c4858d34f0440394c2aa772ebaca38, CC BY 4.0 (yazılar ve amblemler değiştirildi, sadeleştirildi)
 "SWAT Police Van", Zack_Hawley, sketchfab.com/3d-models/5b9076973cda47e98609640d745bb8ce, CC BY 4.0 (yazılar değiştirildi, sadeleştirildi)
