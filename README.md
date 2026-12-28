@@ -16,5 +16,7 @@ Araba ve motorlar: "Realistic Cars", "Premium Motorcycles", "Passenger Jets", "P
 "SWAT Police Van", Zack_Hawley, sketchfab.com/3d-models/5b9076973cda47e98609640d745bb8ce, CC BY 4.0 (yazılar değiştirildi, sadeleştirildi)
 "Fire Engine with Ladder Low Poly", afcm.contact, sketchfab.com/3d-models/b72d3b0536da4a68ae306bb6e1bc7617, CC BY 4.0 (sadeleştirildi)
 "Eden Arena", Karpulya, sketchfab.com/3d-models/8f1caa3250424e8e8769a405f1194468, CC BY 4.0 (renkleri ve sahası değiştirildi)
+"Korean LCT Type Car Ferry", sealandair, sketchfab.com/3d-models/692f8369b39740cfab7feb962f1693c3, CC BY 4.0 (renkleri sadeleştirildi)
+Otobüs durakları ve iskeleler: © OpenStreetMap katkıcıları (ODbL), Overture Maps üzerinden
 Hastane, karakol, itfaiye ve belediye yerleri: Overture Maps Foundation (CDLA-Permissive 2.0, Apache 2.0 ve CC BY 4.0 kaynaklar)
 Ayvacık haritası: Overture Maps / © OpenStreetMap katkıcıları (ODbL)
