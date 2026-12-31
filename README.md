@@ -8,7 +8,7 @@ Harita © OpenStreetMap, Overture Maps, Microsoft, ESA WorldCover · Doku, ağa�
 Araba ve motorlar: "Realistic Cars", "Premium Motorcycles", "Passenger Jets", "Premium Aircraft", vinish.dev, CC BY 4.0, sadeleştirildi
 
 ## Araba içi modeli
-"Volvo S90 Recharge (Free)", lazercar, sketchfab.com/3d-models/9462b07c10244fd4a28d86846dc9e3a9, CC BY 4.0 (logolar çıkarıldı, sadeleştirildi, renkleri değiştirildi)
+"Volvo S90 Recharge (Free)", lazercar, Dan_man5000, theuniversalmodeler, BaldGuyMartin, Dfuxxc, desins, bekon7831, David_Holiday, nekkantisrikar2007, dzhusione, sketchfab.com/3d-models/9462b07c10244fd4a28d86846dc9e3a9, CC BY 4.0 (logolar çıkarıldı, sadeleştirildi, renkleri değiştirildi)
 "Eachine E58 Pocket Drone - Game Ready Asset", the_Thorminator, sketchfab.com/3d-models/95c15555467b455ea9e2e923904e9b60, CC BY 4.0 (yazılar çıkarıldı, renkleri açıldı)
 "Cat Sitting", chaitanyak, sketchfab.com/3d-models/f668e55f12d8460f898545855b0f244d, CC BY 4.0 (sadeleştirildi)
 
